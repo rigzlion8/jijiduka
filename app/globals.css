@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Next.js Image component fixes (optimized version) */
+.next-image-wrapper {
+  @apply relative w-full h-full;
+}
+.next-image-wrapper > span {
+  @apply !static;
+}
+.next-image-wrapper img {
+  @apply !relative !h-auto !w-auto max-w-full max-h-full object-contain;
+}
+
+/* Custom base styles (enhanced) */
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply antialiased text-gray-900 bg-white m-0 p-0 leading-normal;
+  }
+}
+
+/* Container constraints (Tailwind-ified) */
+@layer components {
+  .container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Product image container (improved) */
+  .product-image-container {
+    @apply relative w-full aspect-square;
+  }
+
+  /* Transition classes (enhanced) */
+  .transition-slow {
+    @apply transition-all duration-300 ease-in-out;
+  }
+
+  /* Navbar components (modern, floating card style) */
+  .navbar {
+    @apply bg-white/80 backdrop-blur border border-gray-200 shadow-lg sticky top-0 z-30 transition-all rounded-xl max-w-5xl mx-auto mt-4;
+  }
+  .navbar-logo {
+    @apply w-10 h-10 rounded-full bg-black flex items-center justify-center shadow-md;
+  }
+  .navbar-links-group {
+    @apply flex gap-6 items-center;
+  }
+  .navbar-btn-group {
+    @apply flex gap-2 items-center;
+  }
+  .navbar-link {
+    @apply font-medium text-gray-600 hover:text-gray-900 transition-colors duration-200 px-2 py-1 rounded hover:bg-gray-100;
+  }
+  .navbar-btn {
+    @apply px-4 py-2 rounded-md font-semibold transition-colors duration-200 shadow-sm;
+  }
+  .navbar-btn-login {
+    @apply border border-gray-900 text-gray-900 hover:bg-gray-900 hover:text-white bg-white;
+  }
+  .navbar-btn-signup {
+    @apply bg-gray-900 text-white hover:bg-gray-800;
+  }
+}
+
+/* Custom utilities */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
